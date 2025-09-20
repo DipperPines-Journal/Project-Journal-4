@@ -1,1 +1,3 @@
 # Project-Journal-4
+
+HE'S HERE. HE'S ERASING EVERYTHING.
